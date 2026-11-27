@@ -1,0 +1,19 @@
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Runtime logs and backups
+*.log
+nohup.out
+*.bak*
+
+# Generated or unrelated local artifacts
+traffic_map_*.png
+line-trans KJV

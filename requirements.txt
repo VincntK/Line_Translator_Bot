@@ -1,0 +1,8 @@
+flask>=3.0.0
+line-bot-sdk>=3.0.0
+sentencepiece>=0.2.0
+opencc>=1.0.0
+python-dotenv>=1.0.0
+argostranslate>=1.11.0
+langdetect>=1.0.9
+# Argos language data must also be installed separately: zh↔en and en↔id.
